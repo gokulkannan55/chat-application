@@ -1,0 +1,24 @@
+{
+  "users": [
+    { "id": 1, "name": "Ram" },
+    { "id": 2, "name": "Kumar" },
+    { "id": 3, "name": "Priya" },
+    { "id": 4, "name": "Anjali" }
+  ],
+  "messages": [
+    {
+      "id": 1,
+      "from": "Ram",
+      "to": "Kumar",
+      "text": "Hi Kumar! How are you?",
+      "time": "10:30 AM"
+    },
+    {
+      "id": 2,
+      "from": "Kumar",
+      "to": "Ram",
+      "text": "Hey Ram! I'm doing great, thanks!",
+      "time": "10:32 AM"
+    }
+  ]
+}
